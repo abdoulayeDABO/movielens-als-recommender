@@ -1,0 +1,14 @@
+# Données MovieLens
+data/
+*.zip
+ml-*/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
