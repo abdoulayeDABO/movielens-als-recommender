@@ -11,3 +11,7 @@ __pycache__/
 spark-warehouse/
 metastore_db/
 derby.log
+
+# Mlflow
+mlruns/
+mlflow.db
