@@ -9,7 +9,9 @@ volumes:
 services:
   jupyterlab:
     pull_policy: missing
-    image: andreper/jupyterlab:4.4.10-spark-3.5.7
+    build: .
+    image: jupyterlab-mlflow:local
+    #image: andreper/jupyterlab:4.4.10-spark-3.5.7
     container_name: jupyterlab
     ports:
       - "8888:8888"
@@ -66,3 +68,4 @@ services:
       --port 5000
       --backend-store-uri sqlite:////opt/workspace/mlflow.db
       --default-artifact-root /opt/workspace/mlruns
+      --allowed-hosts "mlflow:5000,mlflow,localhost:5000,127.0.0.1:5000"
