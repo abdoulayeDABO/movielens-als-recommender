@@ -15,3 +15,7 @@ derby.log
 # Mlflow
 mlruns/
 mlflow.db
+
+
+#env
+.env
